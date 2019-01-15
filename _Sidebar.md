@@ -1,0 +1,1 @@
+Welcome to the **Tirrada's Hub** official wiki!
