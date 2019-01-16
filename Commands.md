@@ -2,7 +2,9 @@
 `h>help` gives you information about the bot.\
 returns HelpMessage\
 `h>support` invites you to the Discord server where support is hosted.\
-returns Invite
+returns Invite\
+`h>say <delete original message> <message>` will delete the invoking message if [delete original message] is "true", and will reply with [message]. Will respond with an error if the user is not an admin.\
+returns Message
 # Level Creation
 `h>createlvl <difficulty>` creates a level with **Pending** status.\
 returns LevelID\
